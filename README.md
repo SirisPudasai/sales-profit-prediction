@@ -1,4 +1,4 @@
-Sales Profit Prediction
+##Sales Profit Prediction
 
 A machine learning project that predicts sales profit using Linear Regression.
 
@@ -17,7 +17,7 @@ Features
 - Joblib
 
 
-## ⚙️ Workflow
+Workflow
 1. Load dataset
 2. Preprocess data (OneHotEncoding + Scaling)
 3. Train Linear Regression model

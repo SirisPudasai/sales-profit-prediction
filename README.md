@@ -1,4 +1,4 @@
-##Sales Profit Prediction
+Sales Profit Prediction
 
 A machine learning project that predicts sales profit using Linear Regression.
 
